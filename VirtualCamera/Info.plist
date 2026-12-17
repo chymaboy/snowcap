@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Шапка Камера</string>
+<key>CFBundleDisplayName</key><string>Шапка Камера</string>
+<key>CFBundleIdentifier</key><string>local.snowcap.camera.host</string>
+<key>CFBundleVersion</key><string>5</string>
+<key>CFBundleShortVersionString</key><string>1.4</string>
+<key>CFBundleExecutable</key><string>SnowcapCamera</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundleDevelopmentRegion</key><string>ru</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSCameraUsageDescription</key><string>Шапка обрабатывает кадры встроенной камеры на Mac и передаёт их в VirtualCamera4Mac.</string>
+</dict></plist>
