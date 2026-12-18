@@ -4,6 +4,7 @@ import SwiftUI
 private final class CameraDelegate: NSObject, NSApplicationDelegate, NSWindowDelegate {
     private var window: NSWindow!
     private let controls=Controls()
+    private let music=MusicController()
     private lazy var panel=VirtualPanel(controls)
     func applicationDidFinishLaunching(_ notification: Notification) {
         NSApp.setActivationPolicy(.regular)
@@ -22,13 +23,14 @@ private final class CameraDelegate: NSObject, NSApplicationDelegate, NSWindowDel
         let body=VStack(spacing:0) {
             Header(model:controls)
             CameraPage(panel:panel,controls:controls)
-        }.frame(minWidth:870,minHeight:550)
-        window=NSWindow(contentRect:NSRect(x:0,y:0,width:1030,height:610),
+            MusicStrip(model:music)
+        }.frame(minWidth:870,minHeight:642)
+        window=NSWindow(contentRect:NSRect(x:0,y:0,width:1030,height:702),
                         styleMask:[.titled,.closable,.resizable,.miniaturizable],backing:.buffered,defer:false)
         window.delegate=self
         window.title="Шапка Камера"
         window.contentView=NSHostingView(rootView:body)
-        window.setContentSize(NSSize(width:1030,height:610))
+        window.setContentSize(NSSize(width:1030,height:702))
         window.isReleasedWhenClosed=false
         window.center()
         window.makeKeyAndOrderFront(nil)
@@ -49,7 +51,10 @@ private final class CameraDelegate: NSObject, NSApplicationDelegate, NSWindowDel
     func applicationDidUnhide(_ notification:Notification) { updatePreviewVisibility() }
 
     func applicationShouldTerminateAfterLastWindowClosed(_ sender:NSApplication)->Bool {true}
-    func applicationWillTerminate(_ notification:Notification){panel.stop()}
+    func applicationWillTerminate(_ notification:Notification){
+        music.stop(wait:true)
+        panel.stop()
+    }
 }
 
 @main

@@ -221,13 +221,13 @@ struct CameraPage:View {
                 Text("VirtualCamera4Mac").font(.system(size:19,weight:.semibold,design:.monospaced))
                     .textSelection(.enabled).foregroundStyle(Color.mint)
                 if panel.driverVisible || panel.active {
-                    Text("Окно можно свернуть. Микрофон настраивается в Толке.").foregroundStyle(.secondary)
+                    Text("Окно можно свернуть. Камера и звук включаются отдельно.").foregroundStyle(.secondary)
                 }
                 if let message=panel.message {
                     Text(message).font(.system(size:13)).foregroundStyle(Color.orange).fixedSize(horizontal:false,vertical:true)
                 }
                 Button(action:{ if panel.active { panel.stop() } else { panel.start() } }) {
-                    Text(panel.active ? "Остановить передачу":"Включить камеру").frame(maxWidth:.infinity)
+                    Text(panel.active ? "Остановить видео":"Включить камеру").frame(maxWidth:.infinity)
                 }.buttonStyle(.borderedProminent).tint(panel.active ? Color.red : Color.teal).controlSize(.large)
             }.frame(width:309,alignment:.leading)
         }

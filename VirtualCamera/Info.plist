@@ -4,8 +4,8 @@
 <key>CFBundleName</key><string>Шапка Камера</string>
 <key>CFBundleDisplayName</key><string>Шапка Камера</string>
 <key>CFBundleIdentifier</key><string>local.snowcap.camera.host</string>
-<key>CFBundleVersion</key><string>5</string>
-<key>CFBundleShortVersionString</key><string>1.4</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>1.5</string>
 <key>CFBundleExecutable</key><string>SnowcapCamera</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>CFBundleIconFile</key><string>AppIcon</string>
@@ -13,4 +13,5 @@
 <key>LSMinimumSystemVersion</key><string>14.0</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>NSCameraUsageDescription</key><string>Шапка обрабатывает кадры встроенной камеры на Mac и передаёт их в VirtualCamera4Mac.</string>
+<key>NSMicrophoneUsageDescription</key><string>«Шапка Камера» смешивает твой голос с Jingle Bells на Mac и передаёт звук в выбранный виртуальный микрофон. В наушники идёт только мелодия.</string>
 </dict></plist>

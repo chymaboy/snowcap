@@ -19,6 +19,8 @@ for name in classic frost elf nordic stars ushanka; do
     done
 done
 echo "PASS six hats and thumbnails"
+xcrun swiftc "${flags[@]}" VirtualCamera/Host/{JingleBells,MusicMix}.swift VirtualCamera/Tests/AudioMix.swift -o build/tests/audio-mix
+build/tests/audio-mix
 xcrun swiftc "${flags[@]}" VirtualCamera/Tests/Discovery.swift -o build/tests/discovery
 xcrun swiftc "${flags[@]}" VirtualCamera/Host/Sink.swift VirtualCamera/Tests/Probe.swift -o build/tests/probe
 xcrun swiftc "${flags[@]}" Sources/{Tracker,HatStyle}.swift VirtualCamera/Host/{Composer,Snowfall,FaceTracking}.swift VirtualCamera/Tests/Render.swift -o build/tests/render
